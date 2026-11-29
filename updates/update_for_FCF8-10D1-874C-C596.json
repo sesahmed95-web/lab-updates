@@ -1,7 +1,7 @@
 {
- "version": "287",
- "file": "update_287.zip",
- "sha256": "20ea18ddc91ded6480ebf95dde8a2951b55d6c66ed8e5d7bc31ae0fae34975b4",
- "sig": "bK0tV+HooV1YB8L1/awhOaTa93oKGkXPQDGTpAPtukrImMKaRV6wf5rZxmduTeGQXHlG9eAKZbZ1H5wPsZjgAg==",
- "notes": "إصلاح التحديث الداخلي وتحسينات"
+ "version": "288",
+ "file": "update_288.zip",
+ "sha256": "92d5c0954b4161fbe558a5d15d4f8d5955e0dc4eb34cd6da56e0f8c60dac046c",
+ "sig": "GqD9paaaP9R+tbVs7Bvx/SnLlZiBaClk1DhQoSSUqV3tX5azgwdYCclV3xwv5iiWVoNyByIbKZJutG2lA6p4Cg==",
+ "notes": ""
 }
